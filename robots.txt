@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://2259top-wq.github.io/YD1/sitemap.xml
